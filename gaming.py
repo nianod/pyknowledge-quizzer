@@ -19,6 +19,7 @@ questions = {
     "Who painted the Mona Lisa?": "leonardo da vinci",
     "Which continent is the Sahara Desert located on?": "africa",
     "What gas do humans need to survive?": "oxygen",
+    "which programming language powers AI?": "Python",
     "What is the national sport of Japan?": "sumo wrestling",
     "Who discovered gravity when an apple fell from a tree?": "isaac newton"
 }
@@ -37,19 +38,24 @@ def the_game():
 
         correct_ans = questions[question].lower()
 
+
         if user_answer == correct_ans:
             print('Correct!!\n')
             scores += 1
         else: 
             print(f"Nice try, but the correct answer is: {questions[question]}\n")
 
+
     print(f"You got {scores} out of {number_of_questions} correct!")
 
  
     play_again = input("Do you want to play again? (yes/no): ").lower().strip()
+
     if play_again == "yes":
         the_game()
+
     else:
         print("Thanks for playing! 👋")
+
 
 the_game()
